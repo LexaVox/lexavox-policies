@@ -1,130 +1,104 @@
 # Privacy Policy
 
-**Effective Date:** February 7, 2026
+**Last updated:** December 30, 2026
 **Controller:** LexaVox
+**Status:** LexaVox is in prelaunch testing (Android release candidate 1.0.7,
+internal testing, United States). This policy describes that release
+candidate. It will be updated, with a new date, before public release and
+before any feature described as inactive below is enabled.
 
-## Data We Collect
-*   **User Content:** Images, audio, text you provide for OCR, translation, summarization, TTS.
-*   **Age Range:** Age range (not exact birthdate) collected during first-run age verification for COPPA compliance and age-appropriate features.
-*   **Device Data:** Basic diagnostics, crash logs, OS version.
-*   **Usage Data:** Feature usage (non-identifying), queued jobs status.
-*   **Referral Program Data:** If you participate in our referral program:
-    * Your unique referral code (8-character alphanumeric)
-    * Referral claims (when someone uses your code) - timestamp only, no personal data of referee
-    * IP address and user agent (for fraud prevention only, not linked to personal identity)
-    * Trial grant status (server-side tracking of promotional trial periods)
-*   **No Sensitive Categories** unless you voluntarily include them in User Content.
+## Core principle
+Free by default, private by design, offline whenever possible. Core
+scanning, OCR, reading, narration, search, and translation (after a
+language model is downloaded) run on your device. No account is required
+for core reading. We do not sell user data and do not use document content
+for ad targeting or model training.
 
-## How We Use Data
-*   Provide OCR, translation, summarization, TTS.
-*   Maintain on-device history and durable storage.
-*   Improve stability and support (diagnostics).
-*   Manage referral program rewards and prevent abuse.
-*   Compliance with legal obligations.
+## Your documents stay on your device
+- Camera capture and photo import: images you select are processed locally
+  with bundled Google ML Kit text recognition. App-owned staging copies are
+  retained only for OCR and interrupted-scan recovery, then deleted after
+  verified durable save (cleanup is retried on failure). Gallery originals
+  remain owned by their provider.
+- Recognized text, geometry, compressed per-page OCR, translations, and
+  reader preferences are stored in app-private storage. Platform backup is
+  disabled in the app manifest.
+- No document upload is part of the active OCR, reading, narration,
+  search, or translation flow in this release candidate. There is no cloud
+  OCR, cloud translation, cloud text-to-speech, cloud speech recognition,
+  or generative-AI processing of your documents in this build.
 
-## Sharing
-*   With cloud providers to perform user-initiated processing (e.g., Google Cloud services for OCR, Translation, STT, TTS, Gemini API).
-*   With analytics/diagnostics services as necessary for app stability (non-identifying where possible).
-*   **We do not sell User Content.**
-*   **We do not use User Content to train models.**
+## Speech
+- Narration uses a locally installed Android text-to-speech voice.
+- Dictation uses Android on-device speech recognition (English, US) with
+  microphone permission; no recording persistence is requested in the
+  active reader. Provisioning an OS language pack is handled by your
+  device vendor, separate from LexaVox.
 
-## Advertising
-*   Rewarded video ads are shown to free tier users to unlock cloud features (Cloud TTS, Cloud Translation, AI features).
-*   Ad providers (Google AdMob) may collect device and usage data per their privacy policies.
-*   Premium and Premium+ subscribers do not see ads.
-*   Users can opt-out of personalized ads via device settings.
-*   Internal promotional banners (not ads) promote our own products and do not share data with third parties.
+## Network activity you initiate
+- Translation models: selecting an additional language may download Google
+  ML Kit model files. Translation itself then runs locally.
+- Public-domain library: catalog/edition requests go to GitHub-hosted
+  content. GitHub may receive request metadata such as your IP address and
+  the edition path requested. Downloaded editions stay on your device.
 
-## Retention
-*   On-device history and stored files remain until you delete them or uninstall the app.
-*   Temporary cloud processing is transient; data is processed in-memory and immediately deleted.
-*   Diagnostics retained per provider policies (Firebase Crashlytics); minimized where feasible.
-*   Referral program data (codes, claims, trial grants) retained in Firestore for the duration of your account to enforce abuse prevention rules. Deleted when you delete your account.
+## Embedded SDKs currently disabled
+The release candidate contains code/libraries that are not active for live
+use, disclosed here for transparency:
+- **Advertising:** Google Mobile Ads and UMP consent code are embedded;
+  live ad requests and app-open ads are disabled in the active reader. No
+  ads interrupt reading, narration, scanning, or translation. Before
+  advertising is enabled, this policy will be updated and consent flows
+  provided where required; the ad provider may then collect device and
+  usage data under its own policy.
+- **Purchases:** RevenueCat and Google Play Billing code is present;
+  purchases and restores are gated off in the current build. No
+  subscription is offered. A planned one-time purchase to remove ads is
+  not active; this policy will be updated before any purchase is enabled,
+  and payment would be processed by Google Play, not by LexaVox directly.
+- **Firebase:** Firebase modules (App/Core, Analytics, Crashlytics, Auth,
+  Remote Config) are linked, with manifest flags deactivating analytics
+  and disabling default Crashlytics/Firebase collection. There is no
+  Firebase account, anonymous or otherwise, for core use, and no referral
+  program. Runtime network verification is still pending, so we do not yet
+  claim Firebase makes no requests; this section will be corrected to
+  match verified behavior before release.
+
+## What we do not collect in this build
+No account credentials, no age-range or birthdate collection, no referral
+codes or claims, no document content, and no sale of personal data.
+
+## Permissions
+Internet (model/library downloads), camera (capture), microphone
+(dictation), media images/audio (import), notifications, vibration, audio
+settings, and legacy storage on Android 12 and below. Some permissions
+(e.g., advertising ID, billing, biometric, exact alarm) arrive transitively
+from embedded SDKs listed above; each will be justified or removed before
+release.
+
+## Retention and deletion
+On-device documents and settings remain until you delete them or uninstall
+the app, which removes locally stored documents, scans, history, language
+models, and settings. There is no LexaVox account to delete for core use in
+this release candidate. For tester signup emails or other records you sent
+us directly, request deletion at the contact below; we will confirm within
+30 days.
+
+## Children
+LexaVox is intended for users 13 and older. We do not knowingly collect
+personal data from children under 13; if we discover such data, we will
+delete it promptly.
+
+## Your rights
+You may request access to, correction of, or deletion of personal data we
+hold about you, and opt out of any sale of data (we do not sell data), by
+contacting us below. We honor applicable privacy rights, including GDPR
+and CCPA rights in their regions. Verification may be required.
 
 ## Security
-*   Data in transit is encrypted (HTTPS/TLS).
-*   On-device storage uses OS-provided sandboxing; you are responsible for device security.
+Network requests use HTTPS/TLS. On-device storage uses OS sandboxing; you
+are responsible for your device's security.
 
-## Your Rights (GDPR/CCPA)
-*   Access, correct, delete your data.
-*   Opt-out of sale (we do not sell data).
-*   Exercise rights via privacy@lexavox.com.
-*   Verification may be required.
-
-## Data & Account Deletion
-
-### How Account Authentication Works
-LexaVox uses anonymous Firebase authentication. This means:
-*   You do not create a username or password account
-*   The app generates a unique anonymous identifier (UID) tied to your device
-*   This allows cloud features and app sync to work without account creation friction
-*   You can use the app fully offline without any authentication
-
-### How to Delete Your Account and Data
-
-#### Option 1: Uninstall the App (Immediate)
-Uninstalling LexaVox immediately removes all locally stored data from your device:
-*   All documents, scans, history, and bookmarks are deleted
-*   All offline language packs are removed
-*   All app settings and preferences are cleared
-*   No data remains on your device
-
-#### Option 2: Request Cloud Data Deletion (GDPR/CCPA)
-If you used cloud features (cloud OCR, translation, TTS, or AI), contact us to delete your Firebase profile and associated cloud processing records:
-
-**Email:** [privacy@lexavox.com](mailto:privacy@lexavox.com?subject=Request%20Account%20Deletion)  
-**Subject:** "Request Account Deletion"
-
-Please include:
-*   Your email address or any contact information you used
-*   A statement that you are requesting deletion of your anonymous Firebase account and any associated cloud processing records
-*   Optionally, the date range you used the app
-
-We will:
-1. Verify your identity if necessary
-2. Delete your anonymous Firebase UID from our backend
-3. Remove all associated cloud processing logs and temporary data
-4. Confirm deletion within 30 days
-
-#### What Gets Deleted
-*   Your anonymous Firebase UID and all related backend records
-*   Cloud processing history and logs
-*   Referral program data (codes, claims, trial grants) if applicable
-*   Any analytics records tied to your device
-
-#### What Does NOT Get Deleted (Cannot Be Deleted)
-*   Locally stored documents on your device (can only be deleted by uninstalling the app)
-*   Aggregated, anonymized usage statistics (cannot be tied to individuals)
-*   Published content you shared publicly (if any)
-
-### Important Notes
-*   **Deletion is permanent:** Once deleted, we cannot recover your data
-*   **Cloud processing is transient:** Cloud features do not permanently store your content—data is processed in-memory and deleted immediately
-*   **No payment account:** LexaVox uses RevenueCat for subscriptions, not a personal account. Subscription cancellation is handled through your device's app store (Apple or Google)
-*   **Verification may be required:** To prevent abuse, we may require proof of device ownership or email verification before processing deletion requests
-
-### Regional Rights
-*   **EU (GDPR):** You have the right to access, correct, and delete your personal data
-*   **California (CCPA):** You have the right to know, delete, and opt-out of sale of personal information
-*   **Other Jurisdictions:** We honor similar data privacy rights in your region
-
-For any questions about account deletion or data privacy, contact **[privacy@lexavox.com](mailto:privacy@lexavox.com)**.
-
-## Children's Privacy (COPPA Compliance)
-*   **Age Requirement:** LexaVox is for users 13 years of age or older.
-*   **Age Verification:** Users select their age range during first use. Users under 13 are blocked from accessing the app.
-*   **Age-Based Features:**
-    * Users under 18 have profanity filter permanently enabled for text-to-speech
-    * Users under 18 receive child-directed advertising (non-personalized, age-appropriate)
-    * Users 18+ can optionally disable the profanity filter in settings
-*   **Data Minimization:** We collect age range only (e.g., "13-17"), not exact birthdates, to minimize personal data collection.
-*   **No Knowingly Collecting from Under 13:** We do not knowingly collect personal data from children under 13. If we discover such data, we will delete it promptly.
-
-## International Transfers
-Data may be processed in multiple regions by third-party processors; protections via contractual safeguards.
-
-## Contact
-[privacy@lexavox.com](mailto:privacy@lexavox.com) for privacy requests.
-
-## Changes
-Updates will be posted; continued use constitutes acceptance.
+## Changes and contact
+Material changes will be posted here with a new date before they take
+effect. Privacy questions: [jason@lexavox.com](mailto:jason@lexavox.com)

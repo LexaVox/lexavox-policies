@@ -1,27 +1,48 @@
 # Data Policy
 
-**Effective Date:** January 15, 2026
+**Last updated:** December 30, 2026
 
-## Data Types
-*   **User Content:** Images, audio recordings, and text that you scan, upload, or generate.
-*   **Age Range:** Age range selected during first-run verification (e.g., "13-17", "18-24") for COPPA compliance and age-appropriate content filtering.
-*   **Diagnostics:** Crash logs and basic usage data (non-identifying) to improve app stability.
+This summarizes how LexaVox handles data in the current prelaunch Android
+release candidate. The Privacy Policy (PRIVACY.md) controls if this
+summary and that policy differ.
+
+## Data types
+- **User Content:** Images, audio, and text you scan, import, or generate.
+  Processed and stored on your device in the current build.
+- **No account data:** Core reading requires no account; no credentials,
+  age range, or birthdate are collected in this build.
+- **No referral data:** There is no referral program.
+- **Network metadata:** Only for activity you initiate — Google ML Kit
+  translation-model downloads, and GitHub-hosted public-domain library
+  requests (GitHub may receive your IP address and the edition path).
 
 ## Storage
-*   **On-Device:** Your history, scanned pages, and exports are stored durably on your device.
-*   **Cloud:** Processing (OCR, Translation, etc.) is transient. Data is sent to the cloud for processing and returned; it is not permanently stored by LexaVox in the cloud.
+- **On-device:** History, scanned pages, recognized text, translations,
+  and settings are stored in app-private storage; platform backup is
+  disabled in the app manifest. Staging copies used for OCR/interrupted-
+  scan recovery are deleted after verified durable save.
+- **Cloud:** No document upload, cloud OCR/translation/TTS/STT, or
+  generative-AI processing is active in this build. Optional future cloud
+  features would require explicit choice and an updated policy first.
 
-## Retention
-*   **User Content:** Retained on your device until you delete specific history items or uninstall the app.
-*   **Diagnostics:** Retained for a limited time per our analytics provider's policies.
+## Embedded SDKs currently disabled
+Google Mobile Ads/UMP (live ads disabled), RevenueCat/Google Play Billing
+(purchases gated off; no subscription offered), and Firebase modules
+(analytics deactivated and default collection disabled in the manifest;
+runtime network verification pending — see PRIVACY.md). This policy will
+be updated before advertising, purchases, analytics, or cloud features are
+enabled.
 
-## Deletion
-*   **User Control:** You can delete individual history items or clear your entire history within the app settings.
-*   **Requests:** You may contact us at privacy@lexavox.com to request data deletion in compliance with GDPR/CCPA.
+## Retention and deletion
+User Content remains on your device until you delete it or uninstall the
+app, which removes local documents, scans, history, models, and settings.
+There is no LexaVox account to delete for core use. For records you sent
+us directly (e.g., tester signup email), request deletion at
+[jason@lexavox.com](mailto:jason@lexavox.com).
 
-## Training
-*   **No Training:** We do not use your User Content to train our AI models.
-
-## Sharing
-*   **Processors:** We share data only with third-party processors (e.g., Google Cloud services, Gemini API) strictly to fulfill your user-initiated requests (e.g., "Translate this page").
-*   **No Sale:** We do not sell your data to third parties.
+## Training and sharing
+- **No training:** We do not use your User Content to train AI models.
+- **No sale:** We do not sell your data, and document content is not used
+  for ad targeting.
+- **Sharing:** Only the user-initiated network activity above, plus any
+  future feature you explicitly enable after an updated policy.

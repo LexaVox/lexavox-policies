@@ -1,27 +1,51 @@
 # Legal Notice
 
-**Last Updated:** January 15, 2026
+**Last updated:** December 30, 2026
 
-## Copyright & IP Ownership
-*   **LexaVox:** We own the app, its code, design, and trademarks.
-*   **User Content:** You retain full ownership of the content you scan, upload, or create using the app. We claim no license or ownership rights over your User Content.
+## Copyright and IP ownership
+- **LexaVox:** We own the app, its code, design, and trademarks.
+- **User Content:** You retain full ownership of content you scan, import,
+  or create using the app. We claim no license or ownership rights over it.
+- **Public-domain library:** Editions offered in the library are believed
+  to be in the public domain in the United States; status can differ in
+  other jurisdictions, and you are responsible for your use there.
 
-## Content Liability & "No Piracy" Disclaimer
-*   **User Responsibility:** You are solely responsible for ensuring you have the necessary rights to scan, upload, and process any content.
-*   **No Assistance:** LexaVox does not assist, enable, or participate in bypassing copyright restrictions or DRM.
-*   **Liability:** LexaVox is not liable for any infringing content submitted by users.
-*   **No Legal Advice:** We do not provide legal advice regarding copyright compliance.
+## Content liability and "no piracy" notice
+- **User responsibility:** You are solely responsible for ensuring you
+  have the necessary rights to scan, import, process, store, and share
+  any content. Converting a work with LexaVox does not grant rights in it.
+- **No assistance:** LexaVox does not assist, enable, or participate in
+  copyright infringement or in bypassing copyright restrictions, DRM,
+  paywalls, or access controls. Unlawful use is prohibited by the Terms of
+  Service (TERMS.md), including its acceptable-use rules.
+- **Liability:** LexaVox is not liable for infringing or unlawful content
+  submitted by users.
+- **No legal advice:** We do not provide legal advice regarding copyright
+  or other compliance.
 
-## AI/ML Disclosure
-*   **Cloud Processing:** OCR, translation, summarization, and TTS features may use third-party cloud AI services (e.g., Google Gemini).
-*   **User-Initiated:** Processing only occurs when you explicitly request it.
-*   **No Training:** Your User Content is **not** used by LexaVox to train AI models.
-*   **Transient:** Cloud processing is transient; content is not retained by LexaVox beyond the duration of the requested task.
+## Processing disclosure
+- **On-device:** In the current prelaunch build, OCR (Google ML Kit),
+  translation (after model download), narration (local Android TTS),
+  dictation (on-device speech recognition), reading, and search run on
+  your device. No cloud OCR/translation/TTS/STT or generative-AI
+  processing of your documents is active.
+- **User-initiated network:** Translation-model downloads from Google and
+  public-domain library requests to GitHub-hosted content, as described
+  in the Privacy Policy (PRIVACY.md).
+- **No training:** Your User Content is not used by LexaVox to train AI
+  models.
+- **Future features:** Optional cloud/AI features, advertising, or
+  purchases are disabled or gated off in the current build and will only
+  be enabled after updated policies/terms and, where required, your
+  explicit choice or consent.
 
-## Third-Party Services
-LexaVox utilizes the following third-party services:
-*   **Google Cloud Platform:** For OCR, translation, summarization, TTS, and Gemini API.
-*   **React Native:** App framework and build tools.
-*   **Platform Services:** iOS and Android system services (Camera, Microphone, Filesystem).
+## Third-party services
+- **Google ML Kit:** On-device text recognition and translation models.
+- **GitHub:** Hosting for public-domain library catalog/editions.
+- **Android platform services:** Camera, microphone, filesystem, local
+  text-to-speech and speech recognition.
+- **Embedded but disabled:** Google Mobile Ads/UMP, RevenueCat/Google Play
+  Billing, and Firebase modules, as disclosed in PRIVACY.md.
 
-These services are governed by their respective terms and privacy policies.
+These services are governed by their respective terms and privacy
+policies.
