@@ -22,7 +22,12 @@ terms; they are not part of the current build.
 
 ## License to use the app
 We grant you a limited, non-exclusive, revocable license to use LexaVox
-for personal or organizational purposes, subject to these Terms.
+for personal or organizational purposes, subject to these Terms. LexaVox
+includes third-party and open-source components (for example Google ML
+Kit, Android platform libraries, embedded SDKs, and open-licensed fonts),
+which remain the property of their respective owners and are governed by
+their own licenses; nothing in these Terms grants you rights in those
+components beyond their applicable licenses.
 
 ## User responsibilities
 - You are solely responsible for all content you scan, import, transcribe,
@@ -47,6 +52,15 @@ You may not use LexaVox, directly or indirectly, to:
   whose possession or distribution is illegal where you are.
 - Harass, threaten, stalk, defame, or impersonate any person; commit fraud
   or deception; or facilitate wrongdoing by others.
+- Use the camera or microphone for unlawful photography or recording,
+  surveillance, stalking, voyeurism, or nonconsensual recording of any
+  person, including recording where a person has a reasonable expectation
+  of privacy, recording private conversations without legally required
+  consent, or capturing images, audio, documents, screens, or credentials
+  you have no right to capture. LexaVox's scanning and dictation features
+  may only be used on material you have the right to capture and process,
+  and you are responsible for complying with recording-consent and privacy
+  laws where you and any recorded person are located.
 - Access accounts, devices, networks, or data without authorization, or
   interfere with the security or operation of the app or related services.
 - Introduce malware or harmful code; scrape, probe, or abuse services or
@@ -65,8 +79,31 @@ You retain all rights to your User Content. LexaVox claims no ownership
 of it and does not use it to train models.
 
 ## Data and retention
-Durable storage is on-device. See the Privacy Policy (PRIVACY.md) for
-network activity, embedded-but-disabled SDKs, retention, and deletion.
+Durable storage is on-device. Temporary source photographs (app-owned
+staging copies made for scanning/OCR) are deleted following successful
+OCR persistence — that is, after the recognized text and necessary
+metadata have been durably saved — with cleanup retried on failure and
+staging retained only as needed for interrupted-scan recovery. Recognized
+text and necessary metadata (such as page geometry and reader settings)
+are retained on your device until you delete them or uninstall. Gallery
+originals remain owned by their provider and are not deleted by LexaVox.
+See the Privacy Policy (PRIVACY.md) for network activity,
+embedded-but-disabled SDKs, retention, and deletion.
+
+## Prepared monetized-release terms — NOT in effect
+The following is prepared language for a possible future monetized
+release. It is **not in effect**, nothing in this section is offered or
+operational in the current build, and it will only take effect if and
+when updated terms are published before monetization is enabled:
+- A one-time, permanent ad-free purchase (planned price US $0.99, a
+  non-consumable) would remove advertising permanently for the purchasing
+  account; it is not a subscription and involves no recurring charge.
+- Payment would be processed by Google Play; entitlement management would
+  use RevenueCat. Refunds would follow Google Play policy.
+- Advertising, if enabled, would use Google AdMob, would never interrupt
+  reading, narration, scanning, or translation, and would only run after
+  any consent required by applicable law (for example via Google's UMP
+  consent flow) has been obtained.
 
 ## Disclaimers
 LexaVox is provided "AS IS" without warranties. We do not guarantee the

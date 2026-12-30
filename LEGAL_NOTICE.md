@@ -3,7 +3,17 @@
 **Last updated:** December 30, 2026
 
 ## Copyright and IP ownership
-- **LexaVox:** We own the app, its code, design, and trademarks.
+- **LexaVox:** We own the app's original code, design, and trademarks,
+  subject to the third-party and open-source components below.
+- **Third-party and open-source components:** LexaVox includes components
+  owned by others and used under their respective licenses, including
+  Google ML Kit and other Google/Android libraries and SDKs (Google Mobile
+  Ads/UMP, Google Play Billing, Firebase modules), RevenueCat SDK, and
+  open-licensed fonts (Atkinson Hyperlegible and Plus Jakarta Sans, under
+  the SIL Open Font License), together with other open-source libraries
+  whose notices and licenses are provided with the app. Those components
+  remain the property of their respective owners; no ownership is claimed
+  over them.
 - **User Content:** You retain full ownership of content you scan, import,
   or create using the app. We claim no license or ownership rights over it.
 - **Public-domain library:** Editions offered in the library are believed
@@ -31,7 +41,10 @@
   processing of your documents is active.
 - **User-initiated network:** Translation-model downloads from Google and
   public-domain library requests to GitHub-hosted content, as described
-  in the Privacy Policy (PRIVACY.md).
+  in the Privacy Policy (PRIVACY.md). The lexavox.com policy pages are
+  static copies synchronized from the authoritative public GitHub
+  repository (github.com/LexaVox/lexavox-policies) and served by our
+  website hosting; see PRIVACY.md.
 - **No training:** Your User Content is not used by LexaVox to train AI
   models.
 - **Future features:** Optional cloud/AI features, advertising, or

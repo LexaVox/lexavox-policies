@@ -9,8 +9,10 @@
   documents on public servers, and no cloud document processing is active.
 - **Encryption in transit:** User-initiated network requests (translation-
   model downloads, public-domain library requests) use HTTPS/TLS.
-- **Staging cleanup:** Temporary scan copies are deleted after verified
-  durable save, with cleanup retried on failure.
+- **Staging cleanup:** Temporary source photographs are deleted following
+  successful OCR persistence (after recognized text and necessary metadata
+  are durably saved), with cleanup retried on failure and staging retained
+  only for interrupted-scan recovery.
 - **Embedded SDKs:** Advertising (Google Mobile Ads/UMP), purchases
   (RevenueCat/Google Play Billing), and Firebase modules are embedded but
   disabled or gated off as disclosed in PRIVACY.md; security and privacy

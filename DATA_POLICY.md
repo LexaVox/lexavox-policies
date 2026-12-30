@@ -17,10 +17,12 @@ summary and that policy differ.
   requests (GitHub may receive your IP address and the edition path).
 
 ## Storage
-- **On-device:** History, scanned pages, recognized text, translations,
-  and settings are stored in app-private storage; platform backup is
-  disabled in the app manifest. Staging copies used for OCR/interrupted-
-  scan recovery are deleted after verified durable save.
+- **On-device:** Recognized text, necessary metadata (page geometry,
+  compressed per-page OCR), translations, history, and settings are stored
+  in app-private storage; platform backup is disabled in the app manifest.
+  Temporary source photographs (staging copies used for OCR/interrupted-
+  scan recovery) are deleted following successful OCR persistence, with
+  cleanup retried on failure; gallery originals are not deleted.
 - **Cloud:** No document upload, cloud OCR/translation/TTS/STT, or
   generative-AI processing is active in this build. Optional future cloud
   features would require explicit choice and an updated policy first.
@@ -39,6 +41,13 @@ app, which removes local documents, scans, history, models, and settings.
 There is no LexaVox account to delete for core use. For records you sent
 us directly (e.g., tester signup email), request deletion at
 [jason@lexavox.com](mailto:jason@lexavox.com).
+
+## Prepared monetized-release summary — NOT in effect
+Prepared only, not operational in the current build: a one-time permanent
+ad-free purchase (planned US $0.99, non-consumable, no subscription) via
+Google Play with RevenueCat entitlement management, and Google AdMob
+advertising only after legally required consent. This policy and
+PRIVACY.md will be updated before either is enabled.
 
 ## Training and sharing
 - **No training:** We do not use your User Content to train AI models.

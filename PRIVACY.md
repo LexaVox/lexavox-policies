@@ -16,10 +16,14 @@ for ad targeting or model training.
 
 ## Your documents stay on your device
 - Camera capture and photo import: images you select are processed locally
-  with bundled Google ML Kit text recognition. App-owned staging copies are
-  retained only for OCR and interrupted-scan recovery, then deleted after
-  verified durable save (cleanup is retried on failure). Gallery originals
-  remain owned by their provider.
+  with bundled Google ML Kit text recognition. Temporary source photographs
+  (app-owned staging copies) are retained only for OCR and interrupted-scan
+  recovery, then deleted following successful OCR persistence — after the
+  recognized text and necessary metadata have been durably saved — with
+  cleanup retried on failure. Recognized text and necessary metadata (such
+  as page geometry, compressed per-page OCR, translations, and reader
+  preferences) are retained on your device as described below. Gallery
+  originals remain owned by their provider and are not deleted by LexaVox.
 - Recognized text, geometry, compressed per-page OCR, translations, and
   reader preferences are stored in app-private storage. Platform backup is
   disabled in the app manifest.
@@ -34,6 +38,19 @@ for ad targeting or model training.
   microphone permission; no recording persistence is requested in the
   active reader. Provisioning an OS language pack is handled by your
   device vendor, separate from LexaVox.
+
+## This website and policy documents
+The policy pages on lexavox.com are static copies synchronized from the
+authoritative public GitHub repository
+(github.com/LexaVox/lexavox-policies); your browser loads them from our
+website hosting (Cloudflare Pages), not from GitHub, unless you choose to
+follow a link to the repository, in which case GitHub may receive request
+metadata such as your IP address. We do not claim the current app
+retrieves policy documents from GitHub; if a future app version does so,
+this policy will be updated before that version is released to disclose
+that retrieval (GitHub may then receive request metadata such as IP
+address, user agent, and the document path requested, and no document
+content would be sent).
 
 ## Network activity you initiate
 - Translation models: selecting an additional language may download Google
@@ -63,6 +80,24 @@ use, disclosed here for transparency:
   program. Runtime network verification is still pending, so we do not yet
   claim Firebase makes no requests; this section will be corrected to
   match verified behavior before release.
+
+## Prepared monetized-release disclosure — NOT in effect
+The following is prepared language for a possible future monetized
+release. It is **not in effect** and none of it is operational in the
+current build; this policy will be updated, with a new date, before any
+of it is enabled, and final production disclosures remain subject to a
+security/SDK audit of the exact release build:
+- Advertising via Google AdMob: Google may collect device identifiers
+  (including advertising ID), IP address, and ad interaction data under
+  Google's policies, only after any consent required by applicable law
+  (for example via Google's UMP consent flow). Ads would never interrupt
+  reading, narration, scanning, or translation, and document content
+  would not be used for ad targeting.
+- A one-time, permanent ad-free purchase (planned US $0.99,
+  non-consumable, no subscription) processed by Google Play, with
+  entitlement management via RevenueCat, which may process purchase
+  receipts, entitlement status, and app/device identifiers needed to
+  verify and restore the purchase.
 
 ## What we do not collect in this build
 No account credentials, no age-range or birthdate collection, no referral
